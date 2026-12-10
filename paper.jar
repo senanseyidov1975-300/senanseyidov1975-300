@@ -1,2 +1,0 @@
-mkdir -p mc_server && cd mc_server
-curl -L -o paper.jar "https://api.papermc.io/v2/projects/paper/versions/1.21.4/builds/222/downloads/paper-1.21.4-222.jar"

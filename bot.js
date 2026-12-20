@@ -8,7 +8,7 @@ const CONFIG = {
   server: {
     // 'ip' və ya 'ip:port'. Port yazmasan 25565 olur.
     address: 'kenanlogaming.aternos.me:36085',
-    version: '1.21.4',
+    version: '1.21.1',          // sunucunun gerçek sürümü
   },
   account: {
     username: 'AFK_Bot',        // 3-16 simvol: hərf, rəqəm, _
